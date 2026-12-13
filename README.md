@@ -25,7 +25,7 @@ With PICO CLI 1.0.0 and a running PICO 6.3.0 emulator:
 
 ```sh
 pico-cli app install app/build/outputs/apk/debug/app-debug.apk --device emulator-5554 --replace
-pico-cli app launch com.example.spatialtennis --device emulator-5554 --activity com.example.spatialtennis.platform.LaunchActivity
+pico-cli app launch io.github.picovibelab.spatialtennis --device emulator-5554 --activity com.example.spatialtennis.platform.LaunchActivity
 ```
 
 The emulator supports installation and launch checks. Physical controller swings, haptics, spatial readability, and complete match interaction require a PICO headset and controllers.

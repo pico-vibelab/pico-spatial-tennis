@@ -9,7 +9,7 @@ android {
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.example.spatialtennis"
+        applicationId = "io.github.picovibelab.spatialtennis"
         minSdk = 35
         targetSdk = 35
         versionCode = 1

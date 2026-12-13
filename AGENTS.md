@@ -41,7 +41,7 @@ All 2D UI must use `com.pico.spatial.ui.design.*` components inside `PicoTheme`.
 ./gradlew assembleDebug
 pico-cli device list --format json
 pico-cli app install app/build/outputs/apk/debug/app-debug.apk
-pico-cli app launch com.example.spatialtennis --activity com.example.spatialtennis.platform.LaunchActivity
+pico-cli app launch io.github.picovibelab.spatialtennis --activity com.example.spatialtennis.platform.LaunchActivity
 ```
 
 ## Next likely work
